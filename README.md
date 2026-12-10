@@ -1,0 +1,1 @@
+# ahkshortcutlikemac-windows-keyboard-shortcuts
